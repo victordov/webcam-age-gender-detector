@@ -34,6 +34,7 @@ The webcam feed will open, showing detected faces with predicted age, gender, an
 
 ## Notes
 
+- Tested only on macOS ARM CPU.
 - Ensure `haarcascade_frontalface_default.xml` is present for face detection.
 - Models are loaded automatically if available.
 
